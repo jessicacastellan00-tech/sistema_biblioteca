@@ -1,1 +1,1 @@
-Print("MANDIOCA")
+print("MANDIOCA")
